@@ -65,7 +65,7 @@ title: "Research"
 
 <summary>
 <span class="research-title">A Politico-Growth Theory of Local Fiscal Policy and Regional Redistribution</span>
-<span class="research-meta">October 2025</span>
+<span class="research-meta">November 2026</span>
 <span class="research-links">Links.
 <a href="files/papers/Politico_Growth.pdf" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();">Draft</a>
 </span>
